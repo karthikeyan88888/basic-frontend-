@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Catalogue</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #2c3e50;
+            color: white;
+        }
+
+        img {
+            width: 80px;
+            height: 110px;
+            object-fit: cover;
+        }
+
+        .price {
+            font-weight: bold;
+            color: green;
+        }
+
+        button {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        button:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Book Catalogue</h1>
+
+<table>
+    <tr>
+        <th>Cover</th>
+        <th>Author</th>
+        
+        <th>Price</th>
+        <th>BUY</th>
+    </tr>
+
+    <tr>
+        <td><img src="https://m.media-amazon.com/images/I/818umIdoruL._AC_UF1000,1000_QL80_.jpg" alt="Book Cover"></td>
+        <td>J.K. Rowling</td>
+        
+        <td class="price">₹499</td>
+        <td><button>Add to Cart</button></td>
+    </tr>
+
+    <tr>
+        <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrdFHPKe6CmFaVvfgfKZqn1iF5pBvqTAnsjw&s" alt="Book Cover"></td>
+        <td>George Orwell</td>
+        
+        <td class="price">₹399</td>
+        <td><button>Add to Cart</button></td>
+    </tr>
+
+    <tr>
+        <td><img src="https://m.media-amazon.com/images/I/617lxveUjYL._SY466_.jpg" alt="Book Cover"></td>
+        <td>Paulo Coelho</td>
+        
+        <td class="price">₹299</td>
+        <td><button>Add to Cart</button></td>
+    </tr>
+
+</table>
+
+</body>
+</html>
